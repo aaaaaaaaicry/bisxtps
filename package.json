@@ -1,0 +1,15 @@
+{
+  "name": "activity-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy-commands": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.13.0",
+    "@discordjs/rest": "^1.6.0",
+    "discord-api-types": "^0.37.62",
+    "dotenv": "^16.0.0"
+  }
+}
